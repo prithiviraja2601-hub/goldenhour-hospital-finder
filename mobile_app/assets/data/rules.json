@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "city": "Chennai, Tamil Nadu",
+  "scoring_weights": {
+    "travel_time": 0.5,
+    "facility_match": 0.3,
+    "bed_availability": 0.1,
+    "verification_freshness": 0.1
+  },
+  "injuries": {
+    "head": {
+      "id": "head",
+      "label_en": "Head Injury",
+      "label_ta": "தலை காயம்",
+      "short_en": "Head",
+      "short_ta": "தலை",
+      "must_have": ["ct", "neurosurgery", "icu", "ot_24x7"],
+      "good_to_have": ["mri", "blood_bank", "trauma_level_1_or_2", "ventilators", "ambulance"],
+      "pre_alert_needs_en": "CT + neurosurgeon + ICU",
+      "pre_alert_needs_ta": "CT + நரம்பியல் அறுவை சிகிச்சை + ICU"
+    },
+    "spine": {
+      "id": "spine",
+      "label_en": "Spine Injury",
+      "label_ta": "முதுகெலும்பு காயம்",
+      "short_en": "Spine",
+      "short_ta": "முதுகு",
+      "must_have": ["mri_or_ct", "neurosurgery", "icu"],
+      "good_to_have": ["mri", "orthopedics", "ot_24x7", "trauma_level_1_or_2", "ambulance"],
+      "pre_alert_needs_en": "MRI/CT + neuro/spine surgeon + ICU",
+      "pre_alert_needs_ta": "MRI/CT + முதுகெலும்பு நிபுணர் + ICU"
+    },
+    "severe_bleeding": {
+      "id": "severe_bleeding",
+      "label_en": "Severe Bleeding",
+      "label_ta": "அதிக இரத்தப்போக்கு",
+      "short_en": "Bleeding",
+      "short_ta": "இரத்தப்போக்கு",
+      "must_have": ["blood_bank", "ot", "trauma_center", "icu"],
+      "good_to_have": ["general_surgery", "open_24x7", "trauma_level_1_or_2", "ambulance"],
+      "pre_alert_needs_en": "Blood bank + OT + Trauma team + ICU",
+      "pre_alert_needs_ta": "இரத்த வங்கி + அறுவை சிகிச்சை + ICU"
+    },
+    "chest_abdomen": {
+      "id": "chest_abdomen",
+      "label_en": "Chest / Abdomen",
+      "label_ta": "மார்பு / வயிறு காயம்",
+      "short_en": "Chest/Abd",
+      "short_ta": "மார்பு/வயிறு",
+      "must_have": ["ct", "general_surgery", "ot", "blood_bank", "icu"],
+      "good_to_have": ["open_24x7", "trauma_level_1_or_2", "xray", "ventilators"],
+      "pre_alert_needs_en": "CT + trauma/general surgeon + OT + blood bank + ICU",
+      "pre_alert_needs_ta": "CT + அறுவை சிகிச்சை நிபுணர் + இரத்த வங்கி + ICU"
+    },
+    "fracture": {
+      "id": "fracture",
+      "label_en": "Fracture",
+      "label_ta": "எலும்பு முறிவு",
+      "short_en": "Fracture",
+      "short_ta": "எலும்பு",
+      "must_have": ["xray", "orthopedics", "ot"],
+      "good_to_have": ["ct", "blood_bank", "open_24x7", "ambulance"],
+      "pre_alert_needs_en": "X-ray + orthopedics + OT",
+      "pre_alert_needs_ta": "எக்ஸ்-ரே + எலும்பியல் + அறுவை சிகிச்சை"
+    },
+    "burns": {
+      "id": "burns",
+      "label_en": "Burns",
+      "label_ta": "தீக்காயம்",
+      "short_en": "Burns",
+      "short_ta": "தீக்காயம்",
+      "must_have": ["burn_unit", "plastic_surgery", "icu"],
+      "good_to_have": ["blood_bank", "ot_24x7", "ventilators", "ambulance"],
+      "pre_alert_needs_en": "Burn unit + plastic surgeon + ICU",
+      "pre_alert_needs_ta": "தீக்காயப் பிரிவு + பிளாஸ்டிக் அறுவை சிகிச்சை + ICU"
+    },
+    "cardiac": {
+      "id": "cardiac",
+      "label_en": "Cardiac Emergency",
+      "label_ta": "இதய அவசரம்",
+      "short_en": "Cardiac",
+      "short_ta": "இதயம்",
+      "must_have": ["cardiology", "ecg", "cath_lab", "icu"],
+      "good_to_have": ["open_24x7", "ventilators", "ambulance"],
+      "pre_alert_needs_en": "Cardiologist + ECG + cath lab + ICU",
+      "pre_alert_needs_ta": "இதய மருத்துவர் + ECG + கேத் லேப் + ICU"
+    },
+    "child": {
+      "id": "child",
+      "label_en": "Child Trauma",
+      "label_ta": "குழந்தை அவசரம்",
+      "short_en": "Child",
+      "short_ta": "குழந்தை",
+      "must_have": ["pediatrics", "picu"],
+      "good_to_have": ["ot_24x7", "blood_bank", "xray", "ct", "ambulance"],
+      "pre_alert_needs_en": "Pediatrician + PICU",
+      "pre_alert_needs_ta": "குழந்தை மருத்துவர் + PICU"
+    },
+    "pregnancy": {
+      "id": "pregnancy",
+      "label_en": "Pregnancy Emergency",
+      "label_ta": "கர்ப்பிணி அவசரம்",
+      "short_en": "Pregnancy",
+      "short_ta": "கர்ப்பிணி",
+      "must_have": ["obstetrics", "blood_bank", "nicu", "ot"],
+      "good_to_have": ["female_doctor_available", "open_24x7", "icu", "ambulance"],
+      "pre_alert_needs_en": "Obstetrics + blood bank + NICU + OT",
+      "pre_alert_needs_ta": "மகப்பேறு + இரத்த வங்கி + NICU + அறுவை சிகிச்சை"
+    },
+    "multiple_injuries": {
+      "id": "multiple_injuries",
+      "label_en": "Multiple Injuries",
+      "label_ta": "பல காயங்கள்",
+      "short_en": "Multi-Trauma",
+      "short_ta": "பல காயம்",
+      "must_have": ["trauma_level_1_or_2", "ct", "ot", "blood_bank", "icu", "neurosurgery", "orthopedics"],
+      "good_to_have": ["general_surgery", "mri", "helipad", "open_24x7", "ventilators"],
+      "pre_alert_needs_en": "Level 1/2 Trauma + CT + OT + blood + ICU + neuro + ortho",
+      "pre_alert_needs_ta": "டிராமா மையம் + CT + OT + இரத்த வங்கி + ICU"
+    }
+  }
+}
